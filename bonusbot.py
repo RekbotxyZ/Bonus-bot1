@@ -5,10 +5,10 @@ from aiogram.filters import CommandStart, Command, Regexp
 from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup
 
 # Bot token'ı (BotFather'dan aldığın token'ı buraya yapıştır)
-BOT_TOKEN = "BURAYA_TOKEN_YAPISTIR"
+BOT_TOKEN = "8249757007:AAES3lCd21_YyNHcUcDXNsdxqPPCj0Xs33w"
 
 # Admin ID (senin Telegram ID'n - /myid yazınca öğren)
-ADMIN_ID = 123456789  # Buraya kendi ID'ni yaz
+ADMIN_ID =8470368136   # Buraya kendi ID'ni yaz
 
 bot = Bot(token=BOT_TOKEN)
 dp = Dispatcher()
